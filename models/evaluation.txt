@@ -1,0 +1,15 @@
+Holdout accuracy: 0.9580
+
+                    precision    recall  f1-score   support
+
+          Advanced       0.96      0.93      0.94        72
+          Beginner       0.99      0.98      0.99       175
+        Elementary       0.91      0.99      0.95        79
+      Intermediate       0.98      0.93      0.95        87
+Upper-Intermediate       0.92      0.94      0.93        87
+
+          accuracy                           0.96       500
+         macro avg       0.95      0.95      0.95       500
+      weighted avg       0.96      0.96      0.96       500
+
+WARNING: Evaluation uses synthetic generated data, not real learner responses.

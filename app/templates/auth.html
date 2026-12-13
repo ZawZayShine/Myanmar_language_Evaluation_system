@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}<div class="panel narrow">
+    <h2>{{ mode }}</h2>
+    <form method="post">
+        <label>Username</label><input name="username" required minlength="3">
+        <label>Password</label><input type="password" name="password" required minlength="6">
+        <button class="btn">{{ mode }}</button>
+    </form>
+    {% if mode == 'Login' %}<p>အကောင့်မရှိသေးပါက <a href="/register">Register</a></p>{% else %}<p>
+        အကောင့်ရှိပြီးသားဆိုလျှင် <a href="/login">Login</a></p>{% endif %}
+</div>{% endblock %}

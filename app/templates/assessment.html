@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block content %}<h1>Myanmar Language Assessment</h1>
+<p>မေးခွန်းတစ်ခုစီအတွက် အဖြေတစ်ခုရွေးပါ။</p>
+<form method="post">{% for q in questions %}<section class="panel"><small>{{ q.category.name }}</small>
+        <h3>{{ loop.index }}. {{ q.prompt }}</h3>
+        {% for choice in q.choices_json|fromjson %}<label class="choice"><input type="radio" name="q_{{ q.id }}"
+                value="{{ choice }}" required> {{ choice }}</label>{% endfor %}
+    </section>{% endfor %}
+    <button class="btn">အဖြေတင်သွင်းမည်</button>
+</form>{% endblock %}
